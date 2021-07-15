@@ -24,7 +24,7 @@
 
 * `playerUpdate` listener
     * receives player data when 1) a new players joins the game lobby or 2) a player "is ready"
-    *`players: {
+    * `players: {
         [username: string] : Player
     }`
 
