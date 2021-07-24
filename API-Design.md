@@ -7,7 +7,7 @@
 | `/game/create` | create game | join game |  |  |
 | `/game/:gameId/connect` | subscribe to game SSE | restart game |  | exit game |
 | `/game/:gameId/join` |    | add player to game | update player status | delete player |
-| `/game/:gameId/start` | start game |  |  |   |
+| `/game/:gameId/join/start` | start game |  |  |   |
 | `/game/:gameId/play` |    | handle player card selection |   |   |
 
 ## Event Listeners
